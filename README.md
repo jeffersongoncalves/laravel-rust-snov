@@ -2,6 +2,10 @@
 
 # Laravel Rust Snov
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-snov?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-snov/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-snov/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-snov/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-snov?style=flat-square)](LICENSE.md)
+
 [Snov.io](https://snov.io) API client for [Laravel for Rust](https://laravel.com/rust): domain search, email finder and verifier, prospects, lists, technology checker and drip campaigns. Built on the framework's HTTP client — `laravel::http::client::fake()` works in your tests.
 
 Rust port of [jeffersongoncalves/laravel-snov](https://github.com/jeffersongoncalves/laravel-snov).
