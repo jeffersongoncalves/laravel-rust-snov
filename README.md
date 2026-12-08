@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-snov](https://github.com/jeffersongonca
 
 ```toml
 [dependencies]
-laravel-rust-snov = { git = "https://github.com/jeffersongoncalves/laravel-rust-snov" }
+laravel-rust-snov = "0.2"
 ```
 
 ```rust
