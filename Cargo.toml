@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-snov"
+name = "jeffersongoncalves-laravel-rust-snov"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Snov.io API client (domain search, email finder/verifier, prospec
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-snov"
 keywords = ["laravel", "snov", "lead-generation", "api-client"]
+
+[lib]
+name = "laravel_rust_snov"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
